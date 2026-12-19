@@ -1,0 +1,37 @@
+.about-hero { background: var(--color-navy); color: var(--color-white); padding: 5.5rem 0; }
+.about-hero-inner { max-width: 850px; }
+.about-hero .eyebrow { color: var(--color-teal); }
+.about-hero h1 { color: var(--color-white); font-size: clamp(2.5rem, 7vw, 4.8rem); line-height: 1; margin-bottom: 1.25rem; }
+.about-hero p:last-child { color: var(--color-white); max-width: 760px; font-size: 1.08rem; margin-bottom: 0; }
+.founder-grid { display: grid; gap: 2.5rem; }
+.founder-photo { width: 100%; height: 480px; object-fit: cover; object-position: center top; border: 1px solid var(--color-border); border-radius: var(--radius); background: var(--color-light-grey); }
+.founder-copy h2 { margin-bottom: .35rem; }
+.founder-role { color: var(--color-teal); font-weight: 700; }
+.founder-copy h3 { margin-top: 2rem; }
+.philosophy-list { list-style: none; padding: 0; display: grid; gap: .65rem; }
+.philosophy-list li { display: flex; align-items: flex-start; gap: .6rem; color: var(--color-text); }
+.philosophy-list svg { color: var(--color-teal); flex: 0 0 auto; }
+.direction-grid, .values-grid { display: grid; gap: 1rem; }
+.direction-card, .value-card { background: var(--color-white); border: 1px solid var(--color-border); border-radius: var(--radius); box-shadow: var(--shadow-soft); }
+.direction-card { padding: 1.5rem; }
+.direction-card > span { color: var(--color-teal); font-size: 1.35rem; font-weight: 800; }
+.direction-card h3 { margin-top: 1.25rem; }
+.direction-card p { color: var(--color-muted); margin-bottom: 0; }
+.value-card { padding: 1.25rem; display: flex; align-items: center; gap: .85rem; }
+.value-card svg { color: var(--color-teal); flex: 0 0 auto; }
+.value-card h3 { margin: 0; font-size: 1rem; }
+.commitment-section { background: var(--color-navy); color: var(--color-white); }
+.commitment-section h2 { color: var(--color-white); }
+.commitment-section .eyebrow { color: var(--color-teal); }
+.commitment-section p { color: var(--color-white); }
+.commitment-grid { display: grid; gap: 2.5rem; }
+.commitment-list { list-style: none; padding: 0; margin: 0; display: grid; gap: .75rem; }
+.commitment-list li { display: grid; grid-template-columns: 48px 1fr; align-items: center; gap: .75rem; border-bottom: 1px solid var(--color-navy-light); padding: .75rem 0; }
+.commitment-list span { color: var(--color-teal); font-weight: 800; }
+@media (min-width: 720px) {
+  .direction-grid { grid-template-columns: repeat(3, 1fr); }
+  .values-grid { grid-template-columns: repeat(2, 1fr); }
+  .founder-grid { grid-template-columns: minmax(280px, .8fr) 1fr; align-items: center; }
+  .commitment-grid { grid-template-columns: .8fr 1.2fr; align-items: start; }
+}
+@media (min-width: 960px) { .values-grid { grid-template-columns: repeat(4, 1fr); } }
