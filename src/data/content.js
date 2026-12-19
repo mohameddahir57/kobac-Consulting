@@ -317,7 +317,7 @@ export const resultsTranslations = {
 export const contactTranslations = {
   en: {
     pageTitle: 'Contact',
-    metaDescription: 'Contact KOBAC Consulting in Mogadishu, Somalia.',
+    metaDescription: 'Contact KOBAC Consulting in Bellville, Cape Town, South Africa.',
     eyebrow: 'Contact us',
     title: 'Let’s discuss your next step',
     intro: 'Share what you want to improve or plan. Our team will use your message to understand how we may be able to help.',
@@ -337,11 +337,11 @@ export const contactTranslations = {
     submit: 'Send message',
     required: 'Please complete all fields.',
     success: 'Thank you. Your message is ready. This demo does not send data to a backend.',
-    mapTitle: 'Map placeholder',
+    mapTitle: 'Location',
   },
   so: {
     pageTitle: 'Nala soo xiriir',
-    metaDescription: 'La xiriir KOBAC Consulting ee Muqdisho, Soomaaliya.',
+    metaDescription: 'La xiriir KOBAC Consulting ee Bellville, Cape Town, Koonfur Afrika.',
     eyebrow: 'Nala soo xiriir',
     title: 'Aan ka wada hadalno talaabada xigta',
     intro: 'Noo sheeg waxa aad doonayso inaad hagaajiso ama qorshayso. Kooxdayadu waxay fariintaada u isticmaali doonaan inay fahmaan sida aan u caawin karno.',
@@ -361,6 +361,6 @@ export const contactTranslations = {
     submit: 'Dir fariinta',
     required: 'Fadlan buuxi dhammaan meelaha.',
     success: 'Mahadsanid. Fariintaada waa diyaar. Demo-kan xog uma diro backend.',
-    mapTitle: 'Meelaha khariidada',
+    mapTitle: 'Goobta',
   },
 };

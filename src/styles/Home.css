@@ -37,5 +37,14 @@
 .cta-inner p:not(.eyebrow) { color: var(--color-muted); margin-bottom: 0; }
 .reveal { opacity: 0; transform: translateY(18px); transition: opacity .55s ease, transform .55s ease; }
 .reveal.is-visible { opacity: 1; transform: none; }
+@media (max-width: 639px) {
+  .hero-inner { min-height: 520px; padding-block: 3.5rem; }
+  .hero h1 { font-size: clamp(2.25rem, 13vw, 3.25rem); }
+  .hero-actions { display: grid; grid-template-columns: 1fr; }
+  .hero-actions a { width: 100%; text-align: center; }
+  .stats-grid { grid-template-columns: 1fr 1fr; }
+  .stat-card { min-height: 145px; padding: 1rem; }
+  .cta-section { padding: 3.25rem 0; }
+}
 @media (min-width: 640px) { .audience-grid { grid-template-columns: repeat(2, 1fr); } .services-grid { grid-template-columns: repeat(2, 1fr); } .stats-grid { grid-template-columns: repeat(4, 1fr); } }
 @media (min-width: 900px) { .audience-grid { grid-template-columns: repeat(5, 1fr); } .audience-card { min-height: 190px; } .services-grid { grid-template-columns: repeat(3, 1fr); } .cta-inner { grid-template-columns: 1fr auto; } }

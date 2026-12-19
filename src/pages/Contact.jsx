@@ -49,15 +49,29 @@ export default function Contact() {
             <div className="contact-detail"><MessageCircle size={20} aria-hidden="true" /><div><span>{copy.whatsapp}</span><a href={`https://wa.me/${siteConfig.whatsapp}`} target="_blank" rel="noreferrer">{siteConfig.phone}</a></div></div>
             <div className="contact-detail"><Mail size={20} aria-hidden="true" /><div><span>{copy.email}</span><a href={`mailto:${siteConfig.email}`}>{siteConfig.email}</a></div></div>
             <div className="contact-detail"><MapPin size={20} aria-hidden="true" /><div><span>{copy.address}</span><p>{siteConfig.address}</p></div></div>
-            <div className="contact-detail"><Clock3 size={20} aria-hidden="true" /><div><span>{copy.hours}</span><p>{siteConfig.workingHours}</p></div></div>
+            <div className="contact-detail contact-hours">
+              <Clock3 size={20} aria-hidden="true" />
+              <div>
+                <span>{copy.hours}</span>
+                <div className="hours-list">
+                  {siteConfig.workingHours.map(({ day, daySo, hours }) => (
+                    <div className="hours-row" key={day}>
+                      <span>{language === 'so' ? daySo : day}</span>
+                      <strong>{hours}</strong>
+                    </div>
+                  ))}
+                </div>
+              </div>
+            </div>
             <a className="whatsapp-contact-button" href={`https://wa.me/${siteConfig.whatsapp}`} target="_blank" rel="noreferrer"><MessageCircle size={20} aria-hidden="true" />{copy.whatsappButton}</a>
             <div className="contact-map-block">
               <h3>{copy.mapTitle}</h3>
               <iframe
                 className="contact-map"
                 title={`${copy.mapTitle}: ${siteConfig.address}`}
-                src="https://www.openstreetmap.org/export/embed.html?bbox=27.85%2C-26.30%2C28.20%2C-26.10&layer=mapnik&marker=-26.2041%2C28.0473"
+                src={`https://www.google.com/maps?q=${siteConfig.mapCoordinates}&z=17&output=embed`}
                 loading="lazy"
+                referrerPolicy="no-referrer-when-downgrade"
               />
             </div>
           </div>

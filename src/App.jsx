@@ -12,7 +12,7 @@ const pageMeta = {
   '/about': ['About KOBAC Consulting', 'Learn about KOBAC Consulting, its founder, vision and commitments.'],
   '/services': ['Consulting Services | KOBAC', 'Business and financial consulting services from KOBAC Consulting.'],
   '/results': ['Results | KOBAC Consulting', 'KOBAC Consulting client support and operating results.'],
-  '/contact': ['Contact KOBAC Consulting', 'Contact KOBAC Consulting in Mogadishu, Somalia.'],
+  '/contact': ['Contact KOBAC Consulting', 'Contact KOBAC Consulting in Bellville, Cape Town, South Africa.'],
 };
 
 export default function App() {

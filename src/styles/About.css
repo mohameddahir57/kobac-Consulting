@@ -35,3 +35,8 @@
   .commitment-grid { grid-template-columns: .8fr 1.2fr; align-items: start; }
 }
 @media (min-width: 960px) { .values-grid { grid-template-columns: repeat(4, 1fr); } }
+@media (max-width: 719px) {
+  .about-hero { padding: 4rem 0; }
+  .about-hero h1 { font-size: 2.45rem; overflow-wrap: anywhere; }
+  .founder-photo { height: 420px; }
+}
